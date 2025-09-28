@@ -1,4 +1,4 @@
-# 500-000-Images-Multilingual-OCR-Dataset-in-21-Languages
+# 500000-Images-Multilingual-OCR-Dataset-in-21-Languages
 
 ---
 license: cc-by-nc-nd-3.0
